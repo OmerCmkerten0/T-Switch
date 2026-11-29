@@ -1,6 +1,6 @@
 #!/bin/bash
 #
-# Setup script for building the SIP-GSM Gateway APK on Debian/Ubuntu.
+# Setup script for building the T-Switch APK on Debian/Ubuntu.
 # Installs JDK 17, Android SDK, build tools, and Gradle wrapper.
 #
 # Usage:
@@ -92,17 +92,21 @@ install_sdk_packages() {
     log "Accepting Android SDK licenses..."
     yes 2>/dev/null | sdkmanager --licenses > /dev/null 2>&1 || true
 
-    log "Installing SDK packages (platform 34, build-tools 34.0.0)..."
+    log "Installing SDK packages (platform 34, build-tools 34.0.0, cmake 3.22.1, NDK)..."
     sdkmanager --install \
         "platform-tools" \
         "platforms;android-34" \
         "build-tools;34.0.0" \
+        "cmake;3.22.1" \
+        "ndk;26.1.10909125" \
         > /dev/null 2>&1
 
     log "Android SDK packages installed:"
     echo "  - platform-tools (adb)"
     echo "  - platforms;android-34"
     echo "  - build-tools;34.0.0"
+    echo "  - cmake;3.22.1"
+    echo "  - ndk;26.1.10909125"
 }
 
 # ── 4. Gradle wrapper ───────────────────────────────
@@ -190,7 +194,7 @@ EOF
 
 echo ""
 echo "========================================="
-echo "  SIP-GSM Gateway — Build Environment"
+echo "  T-Switch — Build Environment"
 echo "========================================="
 echo ""
 

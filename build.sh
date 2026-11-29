@@ -1,6 +1,6 @@
 #!/bin/bash
 #
-# Build script for SIP-GSM Gateway APK + Magisk module.
+# Build script for T-Switch APK + Magisk module.
 #
 # Prerequisites:
 #   sudo ./setup.sh    # run once to install JDK, Android SDK, etc.
@@ -123,8 +123,8 @@ build_apk() {
     if [ -f "$APK_PATH" ]; then
         echo ""
         echo "APK built: $APK_PATH"
-        cp "$APK_PATH" "$SCRIPT_DIR/gateway.apk"
-        echo "Copied to: $SCRIPT_DIR/gateway.apk"
+        cp "$APK_PATH" "$SCRIPT_DIR/tswitch.apk"
+        echo "Copied to: $SCRIPT_DIR/tswitch.apk"
     else
         echo "ERROR: APK not found at $APK_PATH"
         exit 1
@@ -186,15 +186,15 @@ build_magisk() {
     # Copy the APK into the Magisk module as a system priv-app.
     # This makes the app a privileged system app, enabling permissions
     # like CAPTURE_AUDIO_OUTPUT that are required for telephony audio capture.
-    mkdir -p "$SCRIPT_DIR/magisk/system/priv-app/Gateway"
-    cp "$SCRIPT_DIR/gateway.apk" "$SCRIPT_DIR/magisk/system/priv-app/Gateway/Gateway.apk"
+    mkdir -p "$SCRIPT_DIR/magisk/system/priv-app/TSwitch"
+    cp "$SCRIPT_DIR/tswitch.apk" "$SCRIPT_DIR/magisk/system/priv-app/TSwitch/TSwitch.apk"
     echo "Included APK as priv-app in Magisk module"
 
     cd "$SCRIPT_DIR/magisk"
-    rm -f "$SCRIPT_DIR/gateway-magisk.zip"
-    zip -r "$SCRIPT_DIR/gateway-magisk.zip" . \
+    rm -f "$SCRIPT_DIR/tswitch-magisk.zip"
+    zip -r "$SCRIPT_DIR/tswitch-magisk.zip" . \
         -x "*.DS_Store" -x "__MACOSX/*"
-    echo "Magisk module: $SCRIPT_DIR/gateway-magisk.zip"
+    echo "Magisk module: $SCRIPT_DIR/tswitch-magisk.zip"
     cd "$SCRIPT_DIR"
 }
 
@@ -215,30 +215,30 @@ install_to_device() {
     if [ "${COUNT:-0}" -gt 1 ]; then
         echo ""
         echo "$COUNT devices connected — refusing to guess which one to install to."
-        echo "Install explicitly:  adb -s <serial> install -r gateway.apk"
+        echo "Install explicitly:  adb -s <serial> install -r tswitch.apk"
         return 0
     fi
 
     if command -v adb &>/dev/null && adb devices 2>/dev/null | grep -q "device$"; then
         echo ""
         echo "=== Device detected — installing ==="
-        adb install -r "$SCRIPT_DIR/gateway.apk"
+        adb install -r "$SCRIPT_DIR/tswitch.apk"
         echo "APK installed."
         echo ""
         echo "To install Magisk module:"
-        echo "  adb push gateway-magisk.zip /sdcard/"
+        echo "  adb push tswitch-magisk.zip /sdcard/"
         echo "  Then install via Magisk Manager on the device."
     else
         echo ""
         echo "No ADB device connected. To install manually:"
-        echo "  adb install gateway.apk"
-        echo "  adb push gateway-magisk.zip /sdcard/"
+        echo "  adb install tswitch.apk"
+        echo "  adb push tswitch-magisk.zip /sdcard/"
     fi
 }
 
 # ── Main ─────────────────────────────────────────────
 
-echo "=== SIP-GSM Gateway Build ==="
+echo "=== T-Switch Build ==="
 echo ""
 
 check_java
@@ -252,11 +252,11 @@ install_to_device
 
 echo ""
 echo "=== Build complete ==="
-echo "  APK:    $SCRIPT_DIR/gateway.apk"
-echo "  Magisk: $SCRIPT_DIR/gateway-magisk.zip"
+echo "  APK:    $SCRIPT_DIR/tswitch.apk"
+echo "  Magisk: $SCRIPT_DIR/tswitch-magisk.zip"
 echo ""
 echo "Deploy to device:"
-echo "  1. adb push gateway-magisk.zip /sdcard/"
+echo "  1. adb push tswitch-magisk.zip /sdcard/"
 echo "     Install via Magisk Manager -> Modules, then reboot"
 echo "     (APK is included in the module as a priv-app)"
 echo "  2. After reboot: open app, grant permissions, set as default phone app"

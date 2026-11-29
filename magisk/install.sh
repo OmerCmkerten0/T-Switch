@@ -35,8 +35,8 @@ unzip -o "$ZIPFILE" -x 'META-INF/*' -d $MODPATH
 # from git without build.sh, or if the user wants to update the APK
 # independently, we fall back to copying the already-installed APK.
 
-PRIV_DIR="$MODPATH/system/priv-app/Gateway"
-PRIV_APK="$PRIV_DIR/Gateway.apk"
+PRIV_DIR="$MODPATH/system/priv-app/TSwitch"
+PRIV_APK="$PRIV_DIR/TSwitch.apk"
 
 if [ -f "$PRIV_APK" ]; then
     ui_print "- APK found in module (from build.sh)"
@@ -49,8 +49,8 @@ else
         cp "$APK_PATH" "$PRIV_APK"
         ui_print "- Copied installed APK to priv-app: $APK_PATH"
     else
-        ui_print "! WARNING: Gateway APK not found!"
-        ui_print "! Install the APK first (adb install gateway.apk),"
+        ui_print "! WARNING: T-Switch APK not found!"
+        ui_print "! Install the APK first (adb install tswitch.apk),"
         ui_print "! then reinstall this Magisk module."
     fi
 fi

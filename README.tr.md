@@ -7,9 +7,11 @@
 
 [🇬🇧 English](README.md) · **🇹🇷 Türkçe**
 
-**Root'lu bir Android telefonu 7/24 çalışan dijital GSM ↔ SIP köprüsüne dönüştürün.**  
-SIM kartınız yedek Android telefonda kalsın; tüm aramalarınızı ve SMS'lerinizi **iPhone (Linphone / Apple PushKit)** veya kendi SIP istemciniz üzerinden net, yankısız ve dijital sesle yönetin.
+**Root'lu bir Android telefonu 7/24 çalışan dijital GSM ↔ SIP ağ geçidine (gateway) ve SMS köprüsüne dönüştürün.**  
+SIM kartınız yedek Android telefonda kalsın; tüm aramalarınızı ve SMS'lerinizi **iPhone (Linphone / Apple PushKit)** veya kendi SIP/VoIP istemciniz üzerinden net, yankısız ve dijital sesle yönetin.
 
+[![Android CI](https://img.shields.io/github/actions/workflow/status/OmerCmkerten0/T-Switch/ci.yml?branch=main&style=flat-square&logo=githubactions&logoColor=white&label=CI)](https://github.com/OmerCmkerten0/T-Switch/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/OmerCmkerten0/T-Switch?style=flat-square&logo=github&color=FF7A1A&label=S%C3%BCr%C3%BCm)](https://github.com/OmerCmkerten0/T-Switch/releases)
 ![Platform](https://img.shields.io/badge/Platform-Android%208.0%2B-34D399?style=flat-square&logo=android&logoColor=white)
 ![Root](https://img.shields.io/badge/Gereksinim-Magisk%20Root-FF7A1A?style=flat-square)
 ![Audio](https://img.shields.io/badge/Ses%20K%C3%B6pr%C3%BCs%C3%BC-G.722%2016kHz%20%2F%20G.711-3B82F6?style=flat-square)
@@ -20,23 +22,29 @@ SIM kartınız yedek Android telefonda kalsın; tüm aramalarınızı ve SMS'ler
 
 ---
 
+## İndir (APK & Magisk Modülü)
+
+Hazır **APK** ve **Magisk Modülü ZIP** paketlerine [**GitHub Releases**](https://github.com/OmerCmkerten0/T-Switch/releases) sayfasından tek tıkla ulaşabilirsiniz.
+
+---
+
 ## Örnek Ekran Görüntüleri
 
 <div align="center">
 <table>
   <tr>
-    <td align="center">
-      <img src="docs/images/screen-home.png" width="235" alt="T-Switch Ana Ekran" /><br/>
+    <td align="center" width="33%">
+      <img src="docs/images/screen-home.png" width="230" alt="T-Switch Ana Ekran" /><br/>
       <b>1. Ana Ekran &amp; Canlı Sistem Paneli</b><br/>
       <sub>Kayıt/TLS durumu, LTE &amp; Wi-Fi sinyali, PushKit özeti ve çağrı/SMS geçmişi</sub>
     </td>
-    <td align="center">
-      <img src="docs/images/screen-settings.png" width="235" alt="T-Switch Ayarlar ve PushKit" /><br/>
+    <td align="center" width="33%">
+      <img src="docs/images/screen-settings.png" width="230" alt="T-Switch Ayarlar ve PushKit" /><br/>
       <b>2. Ayarlar &amp; Linphone PushKit</b><br/>
       <sub>Apple PushKit uyandırıcı, SIP hesap ayarları ve tek tık PushKit testi</sub>
     </td>
-    <td align="center">
-      <img src="docs/images/screen-dialer.png" width="235" alt="T-Switch Tuş Takımı" /><br/>
+    <td align="center" width="33%">
+      <img src="docs/images/screen-dialer.png" width="230" alt="T-Switch Tuş Takımı" /><br/>
       <b>3. Telefon &amp; SMS Tuş Takımı</b><br/>
       <sub>Doğrudan GSM arama, hızlı SMS gönderimi ve alt gezinme çubuğu</sub>
     </td>
@@ -251,8 +259,9 @@ T-Switch/
 
 ---
 
-## Lisans
+## Geliştirici & Lisans
 
+[@OmerCmkerten0](https://github.com/OmerCmkerten0) (**T-Noktası / T-Switch**) tarafından geliştirilmektedir.  
 **T-Switch (T-Noktası GSM ↔ SIP Call Switcher)**, General Mobile GM 8 (`msm8937`) root ALSA ses enjeksiyonu, Apple PushKit hibrit bulut/yerel yönlendirme, Kiosk otomasyonu ve uzaktan komut terminali ile geliştirilmiş açık kaynaklı bir GSM ↔ SIP köprüsüdür.
 
-Lisans detayları için [LICENSE](LICENSE) dosyasına bakın.
+Lisans, katkı ve güvenlik detayları için [LICENSE](LICENSE), [CONTRIBUTING.md](CONTRIBUTING.md) ve [SECURITY.md](SECURITY.md) dosyalarına bakın.

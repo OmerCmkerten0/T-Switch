@@ -7,9 +7,11 @@
 
 **🇬🇧 English** · [🇹🇷 Türkçe](README.tr.md)
 
-**Turn a rooted Android phone into a 24/7 digital GSM ↔ SIP bridge.**  
-Keep your SIM card in a spare Android device and handle all your cellular calls and SMS directly from your **iPhone (Linphone / Apple PushKit)** or any SIP client — with clean, echo-free, end-to-end digital audio.
+**Turn a rooted Android phone into a 24/7 digital GSM ↔ SIP gateway & SMS bridge.**  
+Keep your SIM card in a spare Android device and handle all your cellular calls and SMS directly from your **iPhone (Linphone / Apple PushKit)** or any SIP/VoIP client — with clean, echo-free, end-to-end digital audio.
 
+[![Android CI](https://img.shields.io/github/actions/workflow/status/OmerCmkerten0/T-Switch/ci.yml?branch=main&style=flat-square&logo=githubactions&logoColor=white&label=CI)](https://github.com/OmerCmkerten0/T-Switch/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/OmerCmkerten0/T-Switch?style=flat-square&logo=github&color=FF7A1A&label=Release)](https://github.com/OmerCmkerten0/T-Switch/releases)
 ![Platform](https://img.shields.io/badge/Platform-Android%208.0%2B-34D399?style=flat-square&logo=android&logoColor=white)
 ![Root](https://img.shields.io/badge/Requires-Magisk%20Root-FF7A1A?style=flat-square)
 ![Audio](https://img.shields.io/badge/Audio%20Bridge-G.722%2016kHz%20%2F%20G.711-3B82F6?style=flat-square)
@@ -20,23 +22,29 @@ Keep your SIM card in a spare Android device and handle all your cellular calls 
 
 ---
 
+## Downloads
+
+Prebuilt **APK** and **Magisk Module ZIP** packages (`v1.4.14`+) are published on the [**GitHub Releases**](https://github.com/OmerCmkerten0/T-Switch/releases) page.
+
+---
+
 ## Screenshots
 
 <div align="center">
 <table>
   <tr>
-    <td align="center">
-      <img src="docs/images/screen-home.png" width="235" alt="T-Switch Home Screen" /><br/>
+    <td align="center" width="33%">
+      <img src="docs/images/screen-home.png" width="230" alt="T-Switch Home Screen" /><br/>
       <b>1. Home &amp; Live Dashboard</b><br/>
       <sub>Registration/TLS badges, LTE &amp; Wi-Fi signal, PushKit summary, and call/SMS history</sub>
     </td>
-    <td align="center">
-      <img src="docs/images/screen-settings.png" width="235" alt="T-Switch Settings and PushKit" /><br/>
+    <td align="center" width="33%">
+      <img src="docs/images/screen-settings.png" width="230" alt="T-Switch Settings and PushKit" /><br/>
       <b>2. Settings &amp; Linphone PushKit</b><br/>
       <sub>Apple PushKit wake-up config, SIP credentials, and one-tap PushKit test</sub>
     </td>
-    <td align="center">
-      <img src="docs/images/screen-dialer.png" width="235" alt="T-Switch Dialer" /><br/>
+    <td align="center" width="33%">
+      <img src="docs/images/screen-dialer.png" width="230" alt="T-Switch Dialer" /><br/>
       <b>3. Local Dialer &amp; Quick SMS</b><br/>
       <sub>Direct GSM calling, quick SMS composer, and bottom navigation</sub>
     </td>
@@ -251,6 +259,7 @@ T-Switch/
 
 ---
 
-## License
+## Maintainer & License
 
-Released under the **MIT License** — see [LICENSE](LICENSE) for details.
+Maintained by [@OmerCmkerten0](https://github.com/OmerCmkerten0) (**T-Noktası / T-Switch**).  
+Released under the **MIT License** — see [LICENSE](LICENSE), [CONTRIBUTING.md](CONTRIBUTING.md), and [SECURITY.md](SECURITY.md) for details.
