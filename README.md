@@ -33,17 +33,17 @@ Prebuilt **APK** and **Magisk Module ZIP** packages (`v1.4.14`+) are published o
 <div align="center">
 <table>
   <tr>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <img src="docs/images/screen-home.png" width="230" alt="T-Switch Home Screen" /><br/>
       <b>1. Home &amp; Live Dashboard</b><br/>
       <sub>Registration/TLS badges, LTE &amp; Wi-Fi signal, PushKit summary, and call/SMS history</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <img src="docs/images/screen-settings.png" width="230" alt="T-Switch Settings and PushKit" /><br/>
       <b>2. Settings &amp; Linphone PushKit</b><br/>
       <sub>Apple PushKit wake-up config, SIP credentials, and one-tap PushKit test</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <img src="docs/images/screen-dialer.png" width="230" alt="T-Switch Dialer" /><br/>
       <b>3. Local Dialer &amp; Quick SMS</b><br/>
       <sub>Direct GSM calling, quick SMS composer, and bottom navigation</sub>

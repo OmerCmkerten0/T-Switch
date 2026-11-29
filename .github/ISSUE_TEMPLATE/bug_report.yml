@@ -1,0 +1,54 @@
+name: Bug Report
+description: Report a bug, crash, or audio/SIP issue in T-Switch
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please fill in the details below so we can reproduce and fix the issue quickly.
+        **Never paste personal SIP passwords or private phone numbers.**
+  - type: input
+    id: version
+    attributes:
+      label: T-Switch Version
+      placeholder: "e.g., v1.4.14"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Android Device Model & SoC
+      placeholder: "e.g., General Mobile GM 8 (MSM8937) / Poco X3 NFC (SM6150)"
+    validations:
+      required: true
+  - type: input
+    id: rom
+    attributes:
+      label: Android Version / ROM / Magisk Version
+      placeholder: "e.g., Android 9 Stock, Magisk v27.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Routing Mode
+      options:
+        - Cloud Mode (CLOUD_ONLY_LINPHONE / sip.linphone.org TLS)
+        - Hybrid Local Mode (HYBRID_LOCAL_IP)
+        - Custom SIP Server (CUSTOM_SIP_WITH_PUSH_WAKE)
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the expected behavior vs. what actually happened.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant Logs (Settings → Logs)
+      description: Redact any personal phone numbers or SIP usernames before pasting.
+      render: text

@@ -33,17 +33,17 @@ Hazır **APK** ve **Magisk Modülü ZIP** paketlerine [**GitHub Releases**](http
 <div align="center">
 <table>
   <tr>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <img src="docs/images/screen-home.png" width="230" alt="T-Switch Ana Ekran" /><br/>
       <b>1. Ana Ekran &amp; Canlı Sistem Paneli</b><br/>
       <sub>Kayıt/TLS durumu, LTE &amp; Wi-Fi sinyali, PushKit özeti ve çağrı/SMS geçmişi</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <img src="docs/images/screen-settings.png" width="230" alt="T-Switch Ayarlar ve PushKit" /><br/>
       <b>2. Ayarlar &amp; Linphone PushKit</b><br/>
       <sub>Apple PushKit uyandırıcı, SIP hesap ayarları ve tek tık PushKit testi</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" valign="top" width="33%">
       <img src="docs/images/screen-dialer.png" width="230" alt="T-Switch Tuş Takımı" /><br/>
       <b>3. Telefon &amp; SMS Tuş Takımı</b><br/>
       <sub>Doğrudan GSM arama, hızlı SMS gönderimi ve alt gezinme çubuğu</sub>

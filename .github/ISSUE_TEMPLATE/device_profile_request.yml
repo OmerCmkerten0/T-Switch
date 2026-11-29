@@ -1,0 +1,40 @@
+name: New Device Audio Profile Request
+description: Request or contribute ALSA/tinymix audio routing support for another Android device
+title: "[Device Support]: "
+labels: ["enhancement", "device-profile"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Help us add dedicated digital audio routing (`DeviceProfile.kt`) for your rooted Android phone!
+        You can collect the diagnostics below via `adb shell` (with `su`) or directly from the T-Switch terminal (`$ <command>`).
+  - type: input
+    id: device
+    attributes:
+      label: Phone Model & Codename
+      placeholder: "e.g., Redmi Note 8 (ginkgo)"
+    validations:
+      required: true
+  - type: input
+    id: soc
+    attributes:
+      label: Chipset / SoC
+      description: Qualcomm Snapdragon devices are strongly preferred.
+      placeholder: "e.g., Qualcomm SM6125 (Snapdragon 665)"
+    validations:
+      required: true
+  - type: textarea
+    id: current_behavior
+    attributes:
+      label: Current Audio Behavior
+      description: Does downlink (caller → SIP) work? Does uplink (SIP → caller) play on the speaker or stay silent?
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Hardware & ALSA Diagnostics
+      description: Paste outputs of `getprop ro.board.platform`, `cat /sys/devices/soc0/machine`, `cat /proc/asound/pcm`, and `tinymix | grep -iE "incall|voice|tx|rx|mute"`.
+      render: bash
+    validations:
+      required: true
